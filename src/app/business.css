@@ -1,0 +1,127 @@
+/* Dedicated business pages, separate from the immersive story. */
+.panaf-business-page{background:#f8f0e8;color:#142338;min-height:100svh}
+.business-heading{position:relative;isolation:isolate;overflow:hidden;padding:calc(var(--header-h,80px) + clamp(1rem,1.8vw,2rem)) 6vw clamp(1.5rem,2.5vw,2.7rem);background:#142338;color:#f8f0e8}
+.business-heading::before{content:'';position:absolute;z-index:-1;inset:0;pointer-events:none;background-image:linear-gradient(90deg,#101e33ef 0%,#142338ce 48%,#1423388c 100%),var(--business-hero-image);background-size:cover;background-position:center;transform:scale(1.015)}
+.business-heading--contact{--business-hero-image:url('/images/launch-building.webp')}
+.business-heading--lands{--business-hero-image:url('/images/yaounde-residential-plot.webp')}
+.business-heading--services{--business-hero-image:url('/images/originals/chantier.webp')}
+.business-heading--projects{--business-hero-image:url('/images/reference-scroll/panaf-projet-hd.svg')}
+.business-breadcrumb{display:flex;align-items:center;gap:.7rem;font-size:.74rem;letter-spacing:.05em}
+.business-breadcrumb a{color:#f8f0e8;text-decoration:underline;text-underline-offset:4px}
+.business-breadcrumb span{color:#e34a60}
+.panaf-business-page .business-heading h1{font:300 clamp(3.3rem,6.5vw,6.5rem)/1 'PANAF Decart',var(--font-manrope),sans-serif;letter-spacing:-.055em;margin:1.25rem 0 .7rem}
+.business-heading p{max-width:62ch;line-height:1.6;font-size:clamp(.95rem,1.3vw,1.15rem);margin:0}
+.business-content{padding:clamp(2rem,4.5vw,4.5rem) 6vw}
+.business-content h2{font:400 clamp(1.6rem,2.8vw,3rem)/1.15 'PANAF Decart',var(--font-manrope),sans-serif;letter-spacing:-.04em;margin:0}
+.land-index-heading{display:flex;justify-content:space-between;gap:1rem;align-items:baseline;margin-bottom:1.5rem}
+.land-index-heading>span{font-size:.75rem;color:#565c63}
+.land-index{border-top:1px solid #14233866}
+.land-index-row{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,.75fr) minmax(0,1fr) minmax(0,.85fr);align-items:center;gap:clamp(.8rem,2vw,2rem);padding:clamp(1.35rem,2.2vw,2.2rem) clamp(.6rem,1vw,1rem);border-bottom:1px solid #14233825;transition:background .2s}
+.land-index-row:not(.land-index-labels):hover{background:#fff9}
+.land-index-labels{padding:.85rem 0;font-size:.68rem;text-transform:uppercase;letter-spacing:.1em;color:#545b63}
+.land-index-row>div{min-width:0;display:grid;gap:.5rem}
+.land-name>span{font:300 clamp(2rem,4.5vw,4.8rem)/1.05 'PANAF Decart',var(--font-manrope),sans-serif;letter-spacing:-.05em}
+.land-name .land-usage{font-size:.67rem;line-height:1.35;text-transform:uppercase;letter-spacing:.09em;color:#a30d25}
+.land-index-row strong{font-weight:500;font-size:clamp(1rem,1.8vw,1.7rem);font-variant-numeric:tabular-nums}
+.land-index-row small{font-size:.78rem;color:#545b63;line-height:1.5}
+.land-index-row .land-mobile-label{display:none}
+.business-link{display:inline-flex;align-items:center;justify-content:space-between;gap:.7rem;width:fit-content;max-width:100%;min-height:44px;padding:.65rem 1rem;border:1px solid #c8102e;border-radius:99px;color:#a30d25;text-decoration:none;font-size:.8rem;transition:background .2s,color .2s}
+.business-link:hover{background:#c8102e;color:white}
+.land-note{max-width:80ch;font-size:.82rem;line-height:1.65;color:#545b63;margin:1.6rem 0 0}
+.business-contact{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(1.5rem,4vw,4.5rem);align-items:start}
+.business-contact-info,.business-contact-form{min-width:0;background:#fff;padding:clamp(1.35rem,3vw,3rem);border:1px solid #14233812;box-shadow:0 16px 45px #14233808}
+.business-contact-info dl{margin:2rem 0}
+.business-contact-info dl>div{padding:1.35rem 0;border-top:1px solid #14233838}
+.business-contact-info dt{color:#545b63;text-transform:uppercase;letter-spacing:.09em;font-size:.7rem;margin-bottom:.65rem}
+.business-contact-info dd{margin:0;font-size:clamp(1rem,1.5vw,1.25rem);line-height:1.6}
+.business-contact-info dd a{display:block;width:fit-content;overflow-wrap:anywhere}
+.business-contact-info dd a:hover{color:#a30d25;text-decoration:underline}
+.business-contact-form .contact-form{margin-top:1.5rem;background:transparent;color:#142338;padding:0;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.2rem 1.4rem}
+.business-contact-form .contact-form>label{min-width:0;color:#142338;font-size:.82rem;font-weight:600;line-height:1.4}
+.business-contact-form .contact-form>label:has(textarea),.business-contact-form .consent,.business-contact-form .contact-form>p{grid-column:1/-1}
+.business-contact-form .contact-form input:not([type=checkbox]),.business-contact-form textarea{background:#fff;color:#142338;border:1px solid #14233838;padding:.85rem .9rem;border-radius:3px;width:100%;font:inherit}
+.business-contact-form .contact-form input::placeholder,.business-contact-form .contact-form textarea::placeholder{color:#6d747c}
+.business-contact-form .contact-form input:focus,.business-contact-form .contact-form textarea:focus{outline:0;border-color:#142338;box-shadow:0 2px 0 #142338}
+.business-contact-form .contact-form .consent{font-size:.78rem;line-height:1.5;color:#414b57;display:flex;flex-wrap:nowrap;align-items:flex-start;gap:.65rem}
+.business-contact-form .consent input{accent-color:#c8102e;flex:none;margin-top:.2rem}
+.business-contact-form .contact-form button{border:0;border-radius:100px;background:#c8102e;color:white;min-height:50px;padding:.8rem 1.2rem;grid-column:1/-1;justify-self:start}
+.business-contact-form .contact-form button:hover{background:#a30d25}
+.panaf-business-page :is(a,button):focus-visible{outline:2px solid #c8102e;outline-offset:4px}
+.panaf-business-page :is(input,textarea):focus-visible{outline:0;box-shadow:0 2px 0 #142338;border-color:#142338}
+.services-page-intro{display:flex;justify-content:space-between;align-items:end;gap:2rem;margin:0 auto clamp(2.5rem,5vw,5rem);max-width:1550px}
+.services-page-eyebrow{display:block;margin-bottom:1rem;color:#a30d25;font-size:.72rem;font-weight:600;letter-spacing:.16em}
+.services-page-intro h2{max-width:18ch;font-size:clamp(2.5rem,4.8vw,5.2rem);line-height:1.02;letter-spacing:-.045em}
+.services-page-count{flex:none;display:flex;align-items:baseline;gap:.7rem;color:#c8102e;font:300 clamp(2.8rem,5vw,5.2rem)/1 'PANAF Decart',var(--font-manrope),sans-serif;font-variant-numeric:tabular-nums}
+.services-page-count small{color:#6c7076;font:500 .68rem/1.3 'PANAF Gilroy',var(--font-inter),sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.services-page-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1.2rem,2.2vw,2.2rem);max-width:1550px;margin:0 auto}
+.services-page-card-reveal{height:100%}
+.services-page-card{position:relative;isolation:isolate;min-width:0;min-height:430px;display:flex;flex-direction:column;align-items:flex-start;padding:clamp(1.6rem,3vw,3rem);background:linear-gradient(145deg,#fff 0%,#fff 72%,#f8f0e8 100%);border:1px solid #14233820;box-shadow:0 18px 48px #1423380a;transition:transform .3s,box-shadow .3s,border-color .3s}
+.services-page-card::before{content:'';position:absolute;inset:0 auto 0 0;width:4px;background:#c8102e;transform:scaleY(.18);transform-origin:top;transition:transform .3s}
+.services-page-card:hover{transform:translateY(-4px);border-color:#c8102e55;box-shadow:0 24px 56px #14233815}
+.services-page-card:hover::before{transform:scaleY(1)}
+.services-page-card-top{width:100%;display:flex;justify-content:space-between;align-items:center;padding-bottom:1rem;border-bottom:1px solid #14233824}
+.services-page-card-top>span{font:300 clamp(3.4rem,5vw,5rem)/1 'PANAF Decart',var(--font-manrope),sans-serif;color:#c8102e;letter-spacing:-.055em}
+.services-page-card-top>small{color:#747982;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase}
+.services-page-card h3{max-width:22ch;margin:1.35rem 0 .9rem;font:400 clamp(1.8rem,2.8vw,2.9rem)/1.08 'PANAF Decart',var(--font-manrope),sans-serif;letter-spacing:-.04em}
+.services-page-card>p{max-width:60ch;color:#344253;font-size:clamp(1rem,1.12vw,1.12rem);line-height:1.7}
+.services-page-card ul{display:grid;gap:.8rem;width:100%;margin:1.2rem 0 1.7rem;padding:1.2rem 0 0;list-style:none;border-top:1px solid #14233820}
+.services-page-card li{display:flex;gap:.75rem;color:#344253;font-size:clamp(.95rem,1.05vw,1.05rem);line-height:1.55}
+.services-page-card li::before{content:'↗';flex:none;color:#c8102e}
+.services-page-card .business-link{margin-top:auto;min-height:48px;padding-inline:1.2rem;font-size:.82rem;font-weight:600}
+/* Footer follows the reference: large negative space, one circular action,
+   two editorial columns, then a restrained bottom line. */
+.panaf-footer{background:#c8102e;color:#fff;padding:clamp(2rem,4svh,3.5rem) 4.1vw clamp(1.5rem,4svh,3.5rem);min-height:0;display:grid;grid-template-rows:auto auto auto;gap:clamp(1.75rem,4svh,3.5rem);box-sizing:border-box}
+.panaf-footer-call{display:grid;place-items:center;min-height:30svh;padding:0}
+.panaf-footer-disc{display:grid;place-content:center;text-align:center;width:clamp(138px,9.5vw,180px);aspect-ratio:1;border-radius:50%;background:linear-gradient(100deg,#c8102e,#a30d25);color:white;text-transform:uppercase;font:500 .74rem/1.45 'PANAF Gilroy',var(--font-inter),sans-serif;letter-spacing:.03em;text-decoration:none;transition:background .25s,transform .25s}
+.panaf-footer-disc:hover{background:#a30d25;transform:translate3d(var(--call-x,0px),var(--call-y,0px),0) scale(1.035)}
+.panaf-footer-call-wrap{position:relative;display:grid;place-items:center;width:clamp(150px,11vw,205px);aspect-ratio:1;touch-action:pan-y}
+.panaf-footer-echo{position:absolute;z-index:0;inset:0;border:1px solid #e34a6060;border-radius:50%;background:#c8102e0a;box-shadow:0 12px 34px #c8102e20;pointer-events:none;transition:transform .22s ease-out,opacity .28s ease-out}
+.panaf-footer-disc{position:relative;z-index:1;width:100%;height:100%;transform:translate3d(var(--call-x,0px),var(--call-y,0px),0);will-change:transform}
+.panaf-footer-disc .call-label{position:relative;z-index:2}
+.panaf-footer-info{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,6rem);align-items:end}
+.panaf-footer-office small{display:block;text-transform:uppercase;letter-spacing:.07em;font-size:.68rem;color:#aab4c3;margin-bottom:.7rem}
+.panaf-footer-office address{font-style:normal;text-transform:uppercase;font-size:clamp(.9rem,1.15vw,1.15rem);line-height:1.5}
+.panaf-footer-contacts{display:flex;flex-wrap:wrap;gap:.4rem 1.15rem;margin-top:.75rem;font-size:.8rem}
+.panaf-footer-contacts a:hover{text-decoration:underline;text-underline-offset:4px}
+.panaf-footer-note{font-size:.76rem;line-height:1.6;color:#aab4c3;max-width:72ch;margin:0;align-self:start}
+.panaf-footer-bottom{display:grid;grid-template-columns:1fr 1fr auto;align-items:end;gap:1.2rem}
+.panaf-footer-hours,.panaf-footer-copyright{font-size:.65rem;line-height:1.5;color:#aab4c3}
+.panaf-footer-copyright{color:#f8f0e8}
+.panaf-footer-actions{display:flex;align-items:center;gap:.55rem}
+.panaf-footer-pill,.panaf-footer-top{display:inline-flex;align-items:center;justify-content:center;gap:.7rem;min-height:42px;padding:.65rem 1.2rem;border-radius:99px;background:#c8102e;color:white;text-transform:uppercase;font-size:.67rem;letter-spacing:.025em;text-decoration:none}
+.panaf-footer-top{width:42px;padding:0}
+.panaf-footer-pill svg,.panaf-footer-top svg{width:17px;height:17px}
+.panaf-footer-pill:hover,.panaf-footer-top:hover{background:#a30d25}
+.panaf-footer a:focus-visible{outline:2px solid #f8f0e8;outline-offset:4px}
+.project-page-intro{max-width:940px;margin:0 auto;padding:clamp(4rem,8vw,8rem) 6vw;text-align:center}
+.business-eyebrow{display:block;color:#a30d25;font-size:.72rem;font-weight:600;letter-spacing:.16em}
+.project-page-intro h2{margin:.9rem 0 1rem;color:#142338;font:400 clamp(2.5rem,4.6vw,4.8rem)/1.04 'PANAF Decart',var(--font-manrope),sans-serif;letter-spacing:-.045em}
+.project-page-intro p{margin:0 auto;color:#414b57;font-size:clamp(1rem,1.2vw,1.15rem);line-height:1.75}
+.project-page-list{padding:0 6vw clamp(4rem,8vw,8rem)}
+.project-feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2rem,5vw,5rem);align-items:center;max-width:1600px;margin:0 auto;padding:clamp(3rem,6vw,6rem) 0;border-top:1px solid #1423382b;scroll-margin-top:calc(var(--header-h) + 20px)}
+.project-feature:nth-child(even) .project-feature-image{order:2}
+.project-feature-image{position:relative;z-index:0;min-width:0;width:100%;height:clamp(320px,34vw,540px);min-height:0;aspect-ratio:auto;margin:0;overflow:hidden;background:#e9e4de}
+.project-feature-image img{object-fit:cover}
+.project-feature-image figcaption{position:absolute;left:0;right:0;bottom:0;padding:.8rem 1rem;background:linear-gradient(0deg,#101e33d9,transparent);color:#fff;font-size:.7rem;letter-spacing:.04em}
+.project-feature-copy{position:relative;z-index:1;min-width:0}
+.project-feature-index{display:block;color:#a30d25;font-size:.7rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+.project-feature-copy h2{margin:.9rem 0 1rem;color:#142338;font:400 clamp(2.2rem,4.2vw,4.3rem)/1.03 'PANAF Decart',var(--font-manrope),sans-serif;letter-spacing:-.05em}
+.project-feature-motto{margin:0 0 1rem;color:#a30d25;font-size:1.05rem;font-weight:600;font-style:italic}
+.project-feature-location{margin:0 0 1rem;color:#525d69;font-size:.82rem;font-weight:600;letter-spacing:.04em}
+.project-feature-description,.project-feature-access{margin:0 0 .8rem;color:#344253;font-size:clamp(1rem,1.12vw,1.12rem);line-height:1.7}
+.project-feature-facts{display:grid;grid-template-columns:1fr 1fr;gap:0 1.25rem;margin:1.5rem 0;padding:0;border-top:1px solid #14233828}
+.project-feature-facts>div{display:grid;gap:.35rem;padding:.9rem 0;border-bottom:1px solid #14233820}
+.project-feature-facts dt{color:#6d747c;font-size:.67rem;letter-spacing:.08em;text-transform:uppercase}
+.project-feature-facts dd{margin:0;color:#142338;font-size:.92rem;line-height:1.5;font-weight:500}
+.project-feature-note{margin:1rem 0 1.4rem;color:#70767d;font-size:.74rem;line-height:1.6}
+@media(max-width:900px){.land-index-row{grid-template-columns:minmax(0,1.25fr) minmax(0,.7fr) minmax(0,1fr) minmax(0,.8fr)}.panaf-footer-bottom{grid-template-columns:1fr auto}.panaf-footer-hours{grid-column:1/-1}}
+@media(max-width:650px){
+ .business-heading{padding:calc(var(--header-h,70px) + 1.1rem) 5vw 1.7rem}.business-content{padding:2rem 5vw}
+ .land-index-labels{display:none}.land-index-row{grid-template-columns:1fr 1fr;gap:1rem;padding:1.5rem 0}.land-index-row .land-name,.land-index-row>div:last-child{grid-column:1/-1}.land-index-row .land-mobile-label{display:block;font-size:.65rem;text-transform:uppercase;letter-spacing:.06em}
+ .business-contact{grid-template-columns:1fr;gap:1.2rem}.business-contact-info,.business-contact-form{padding:1.25rem}.business-contact-form .contact-form{grid-template-columns:1fr}
+ .services-page-intro{align-items:flex-start;flex-direction:column;gap:1rem}.services-page-intro h2{font-size:clamp(2.4rem,9vw,4rem)}.services-page-grid{grid-template-columns:1fr}.services-page-card{min-height:0;padding:1.45rem}.services-page-card:hover{transform:none}
+ .panaf-footer{padding:2rem 5vw 1.5rem;grid-template-rows:auto auto auto;gap:2rem;min-height:0}
+ .panaf-footer-call{min-height:24svh;padding:0}.panaf-footer-info,.panaf-footer-bottom{grid-template-columns:1fr;gap:1.5rem}.panaf-footer-hours{grid-column:auto}.panaf-footer-actions{justify-content:space-between}
+ .project-page-intro{padding:3.5rem 5vw}.project-page-list{padding:0 5vw 4rem}.project-feature{grid-template-columns:1fr;gap:1.5rem;padding:2.5rem 0}.project-feature:nth-child(even) .project-feature-image{order:0}.project-feature-image{height:auto;min-height:0;aspect-ratio:4/3}.project-feature-facts{grid-template-columns:1fr 1fr}
+}
+@media(prefers-reduced-motion:reduce){.panaf-footer-disc,.panaf-footer-echo,.business-link,.services-page-card,.services-page-card::before{transition:none}.panaf-footer-disc:hover,.services-page-card:hover{transform:none}}

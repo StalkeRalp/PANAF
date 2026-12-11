@@ -1,0 +1,3 @@
+# Réalisation Blueprint
+Fond final : public/images/yaounde-residential-plot.webp, illustration panoramique générée d'une parcelle résidentielle aménagée sur les hauteurs tropicales de Yaoundé. Le visuel place la villa à droite et le texte à gauche. Le décor est conceptuel et ne représente ni une parcelle ni un projet PANAF réel.
+La lumière et les teintes changent uniquement de 70 à 90 % de progression. Le panoramique souris est actif uniquement sur souris fine après 78 %, plafonné à environ 6 degrés horizontalement et 3,7 degrés verticalement, et revient au cadrage initial en quittant la scène. Aucun changement de géométrie ou de durée du scroll.

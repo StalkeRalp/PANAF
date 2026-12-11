@@ -1,0 +1,126 @@
+/* Light editorial theme for every route except the immersive home page. */
+body:not(:has(.launch-blueprint-sequence)) .site-header.panaf-header{
+ background:#fff!important;color:#171717;border-bottom:1px solid #e8e5e0;box-shadow:0 4px 18px #14233808
+}
+body:not(:has(.launch-blueprint-sequence)) .site-header.panaf-header .era-primary-nav,
+body:not(:has(.launch-blueprint-sequence)) .site-header.panaf-header .era-header-right{color:#171717}
+body:not(:has(.launch-blueprint-sequence)) .site-header.panaf-header .era-primary-nav a{color:#171717}
+body:not(:has(.launch-blueprint-sequence)) .site-header.panaf-header .era-primary-nav a[aria-current=location]{color:#c8102e}
+body:not(:has(.launch-blueprint-sequence)) .site-header.panaf-header .era-contact-pill,
+body:not(:has(.launch-blueprint-sequence)) .site-header.panaf-header .era-menu-trigger{color:#171717;border-color:#14233838;background:#fff}
+body:not(:has(.launch-blueprint-sequence)) .era-menu-dialog,
+body:not(:has(.launch-blueprint-sequence)) .era-menu-dialog::backdrop{background:#fff;color:#142338}
+body:not(:has(.launch-blueprint-sequence)) .era-menu-header{background:#fff;color:#142338}
+body:not(:has(.launch-blueprint-sequence)) .era-menu-dialog .era-menu-body,
+body:not(:has(.launch-blueprint-sequence)) .era-menu-dialog .era-menu-links,
+body:not(:has(.launch-blueprint-sequence)) .era-menu-dialog .era-menu-links nav a,
+body:not(:has(.launch-blueprint-sequence)) .era-menu-dialog .era-menu-links nav button{color:#142338}
+body:not(:has(.launch-blueprint-sequence)) .era-menu-dialog .era-menu-art{opacity:.12}
+
+body:not(:has(.launch-blueprint-sequence)) .panaf-footer{
+ background:#c8102e;color:#fff;border-top:1px solid #a30d25
+}
+body:not(:has(.launch-blueprint-sequence)) .panaf-footer-office small,
+body:not(:has(.launch-blueprint-sequence)) .panaf-footer-note,
+body:not(:has(.launch-blueprint-sequence)) .panaf-footer-hours,
+body:not(:has(.launch-blueprint-sequence)) .panaf-footer-copyright{color:#fff}
+body:not(:has(.launch-blueprint-sequence)) .panaf-footer a:focus-visible{outline-color:#c8102e}
+body:not(:has(.launch-blueprint-sequence)) .panaf-footer-logo-light{display:block}
+body:not(:has(.launch-blueprint-sequence)) .panaf-footer-logo-dark{display:none}
+body:not(:has(.launch-blueprint-sequence)) .panaf-footer-fact small,
+body:not(:has(.launch-blueprint-sequence)) .panaf-footer-icon,
+body:not(:has(.launch-blueprint-sequence)) .panaf-footer-map>small{color:#ffe3e7}
+body:not(:has(.launch-blueprint-sequence)) .panaf-footer-disc{background:#fff;color:#c8102e}
+body:not(:has(.launch-blueprint-sequence)) .panaf-footer-disc:hover{background:#ffe3e7}
+body:not(:has(.launch-blueprint-sequence)) .panaf-footer-pill,
+body:not(:has(.launch-blueprint-sequence)) .panaf-footer-top{background:#fff;color:#c8102e}
+body:not(:has(.launch-blueprint-sequence)) .panaf-footer-pill:hover,
+body:not(:has(.launch-blueprint-sequence)) .panaf-footer-top:hover{background:#ffe3e7}
+
+body:not(:has(.launch-blueprint-sequence)) .panaf-business-page{background:#fff;color:#142338}
+body:not(:has(.launch-blueprint-sequence)) .business-heading{
+ background:#fff;color:#142338;border-bottom:1px solid #14233818
+}
+body:not(:has(.launch-blueprint-sequence)) .business-heading::before{
+ background-image:linear-gradient(90deg,#c8102eeb 0%,#c8102edc 22%,#c8102e9c 39%,#c8102e45 54%,#c8102e12 66%,transparent 76%),var(--business-hero-image)
+}
+body:not(:has(.launch-blueprint-sequence)) .business-breadcrumb,
+body:not(:has(.launch-blueprint-sequence)) .business-breadcrumb a,
+body:not(:has(.launch-blueprint-sequence)) .panaf-business-page .business-heading h1,
+body:not(:has(.launch-blueprint-sequence)) .business-heading p{color:#fff;text-shadow:0 1px 12px #64102045}
+body:not(:has(.launch-blueprint-sequence)) .panaf-business-page .business-heading h1{color:#fff;text-shadow:0 2px 18px #64102055}
+body:not(:has(.launch-blueprint-sequence)) .business-breadcrumb,
+body:not(:has(.launch-blueprint-sequence)) .business-breadcrumb a{color:#fff}
+body:not(:has(.launch-blueprint-sequence)) .business-breadcrumb a:hover{color:#c8102e}
+
+body:not(:has(.launch-blueprint-sequence)) .page{background:#fff;color:#142338}
+
+/* Keep banner photography visible while the white text field stays readable. */
+body:not(:has(.launch-blueprint-sequence)) .business-heading::before{background-position:center,right center}
+body:not(:has(.launch-blueprint-sequence)) .business-heading::before{transform:none}
+body:not(:has(.launch-blueprint-sequence)) .business-heading h1,
+body:not(:has(.launch-blueprint-sequence)) .business-heading p,
+body:not(:has(.launch-blueprint-sequence)) .business-breadcrumb{position:relative;z-index:1}
+
+/* Square red frames add a restrained PANAF accent to inner pages. */
+body:not(:has(.launch-blueprint-sequence)) .business-contact-info,
+body:not(:has(.launch-blueprint-sequence)) .business-contact-form,
+body:not(:has(.launch-blueprint-sequence)) .services-page-card,
+body:not(:has(.launch-blueprint-sequence)) .project-feature-image,
+body:not(:has(.launch-blueprint-sequence)) .land-index{border-color:#c8102e55}
+body:not(:has(.launch-blueprint-sequence)) .project-feature-image,
+body:not(:has(.launch-blueprint-sequence)) .services-page-card,
+body:not(:has(.launch-blueprint-sequence)) .business-contact-info,
+body:not(:has(.launch-blueprint-sequence)) .business-contact-form{border-radius:0}
+
+body:not(:has(.launch-blueprint-sequence)) .panaf-gallery-page,
+body:not(:has(.launch-blueprint-sequence)) .panaf-gallery-page .panaf-portfolio{
+ background:#fff!important;color:#142338
+}
+body:not(:has(.launch-blueprint-sequence)) .panaf-gallery-page .portfolio-intro-visual,
+body:not(:has(.launch-blueprint-sequence)) .panaf-gallery-page .portfolio-card .portfolio-image{
+ border:1px solid #c8102e88;padding:5px;background:#fff
+}
+body:not(:has(.launch-blueprint-sequence)) .panaf-gallery-page .portfolio-tabs button{
+ border-radius:0;border-color:#c8102e70
+}
+body:not(:has(.launch-blueprint-sequence)) .panaf-gallery-page .portfolio-tabs button[aria-pressed=true]{
+ background:#c8102e;color:#fff;border-color:#c8102e
+}
+body:not(:has(.launch-blueprint-sequence)) .panaf-gallery-page .portfolio-intro-visual{
+ border:2px solid #a30d25;padding:clamp(.65rem,1vw,1rem);background:linear-gradient(135deg,#c8102e,#a30d25)!important;color:#fff;align-self:center
+}
+body:not(:has(.launch-blueprint-sequence)) .panaf-gallery-page .portfolio-intro-photo{aspect-ratio:16/9}
+body:not(:has(.launch-blueprint-sequence)) .panaf-gallery-page .portfolio-intro-visual .portfolio-logo{filter:brightness(0) invert(1)}
+body:not(:has(.launch-blueprint-sequence)) .panaf-gallery-page .portfolio-intro-visual small{color:#fff}
+
+/* Footer identity, contact icons and linked location map. */
+.panaf-footer{padding-top:1rem;padding-bottom:.9rem;gap:.75rem}
+.panaf-footer-call{min-height:0;display:grid;place-items:center}
+.panaf-footer-call-wrap{width:clamp(130px,8vw,155px)}
+.panaf-footer-disc{background:#fff;color:#c8102e}
+.panaf-footer-disc:hover{background:#ffe3e7}
+.panaf-footer-pill,.panaf-footer-top{background:#fff;color:#c8102e}
+.panaf-footer-pill:hover,.panaf-footer-top:hover{background:#ffe3e7}
+.panaf-footer-fact small,.panaf-footer-map>small{color:#ffe3e7}
+.panaf-footer-info{grid-template-columns:minmax(0,1fr) minmax(135px,165px) minmax(220px,1fr);align-items:center;gap:clamp(1rem,2vw,2rem)}
+.panaf-footer-brand{display:grid;justify-items:start;gap:.45rem;margin-bottom:.8rem}
+.panaf-footer-logo{display:block;width:clamp(155px,13vw,220px);height:auto}
+.panaf-footer-logo-dark{display:none}
+.panaf-footer-brand small,.panaf-footer-fact small{font-size:.63rem;letter-spacing:.1em;text-transform:uppercase}
+.panaf-footer-facts{display:grid;gap:.55rem}
+.panaf-footer-fact{display:grid;grid-template-columns:30px minmax(0,1fr);gap:.7rem;align-items:center;font-size:.78rem;line-height:1.5}
+.panaf-footer-fact small{display:block;margin-bottom:.18rem;color:#ffe3e7}
+.panaf-footer-fact address{font-style:normal}
+.panaf-footer-icon{box-sizing:border-box;width:30px;height:30px;padding:6px;color:#c8102e;background:#fff;border-radius:50%;stroke-width:1.8;margin:0}
+.panaf-footer-contact-list{display:grid;justify-items:start;gap:.15rem}
+.panaf-footer-map{min-width:0}
+.panaf-footer-map .panaf-footer-note{font-size:.66rem;line-height:1.45;margin:0 0 .65rem;max-width:none}
+.panaf-footer-map-frame{height:clamp(135px,10vw,155px);position:relative;overflow:hidden;border:2px solid #c8102e;background:#f2f1ed}
+.panaf-footer-map-frame iframe{width:100%;height:100%;border:0;pointer-events:none;filter:saturate(.65)}
+.panaf-footer-map-frame>a{position:absolute;inset:0;z-index:2}
+.panaf-footer-map-frame>span{position:absolute;z-index:3;left:.5rem;bottom:.5rem;padding:.5rem .65rem;background:#c8102e;color:#fff;font-size:.61rem;letter-spacing:.07em;pointer-events:none}
+.panaf-footer-map>small{display:block;margin-top:.5rem;color:#c8102e;font-size:.62rem;letter-spacing:.12em}
+.panaf-footer-bottom{grid-template-columns:1fr auto}
+@media(max-width:900px){.panaf-footer-info{grid-template-columns:minmax(0,1fr) 135px minmax(0,1fr);gap:1rem}.panaf-footer-map{grid-column:auto}.panaf-footer-map-frame{height:145px}}
+@media(max-width:650px){.panaf-footer-info{grid-template-columns:1fr}.panaf-footer-map{grid-column:auto}.panaf-footer-map-frame{height:135px}.panaf-footer-bottom{grid-template-columns:1fr auto}}

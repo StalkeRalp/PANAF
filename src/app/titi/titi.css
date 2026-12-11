@@ -1,0 +1,7 @@
+body:has(.titi-video-page) .site-header,
+body:has(.titi-video-page) .panaf-footer{display:none!important}
+body:has(.titi-video-page) #contenu{min-height:100svh;margin:0;padding:0}
+.titi-video-page{position:relative;width:100%;height:100svh;min-height:100svh;margin:0;padding:0;overflow:hidden;display:grid;place-items:center;background:#eeeeed}
+.titi-source-video{display:block;width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain;object-position:center;background:#eeeeed;filter:none;mix-blend-mode:normal;opacity:1}
+@media(max-width:767px){.titi-video-page{height:100dvh;min-height:100dvh}.titi-source-video{width:100%;height:100%;object-fit:contain}}
+@media(prefers-reduced-motion:reduce){.titi-source-video{object-fit:contain}}

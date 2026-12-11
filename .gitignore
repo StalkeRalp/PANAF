@@ -1,0 +1,18 @@
+node_modules/
+.next/
+out/
+coverage/
+playwright-report/
+test-results/
+*.tsbuildinfo
+.env*
+!.env.example
+.DS_Store
+
+# Les archives client brutes et titres fonciers ne doivent pas être ajoutés.
+ONANA.zip
+README-MEDIAS.txt
+
+# Licensed client-provided webfonts: local installation only.
+public/fonts/Gilroy-*.woff
+public/fonts/Decart-*.woff2

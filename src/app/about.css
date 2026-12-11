@@ -1,0 +1,39 @@
+.panaf-about{--about-ink:#171717;--about-muted:#5b5855;--about-accent:#c8102e;background:#fff;color:var(--about-ink);padding:clamp(5rem,10vw,10rem) clamp(5vw,8vw,9rem);font-family:'PANAF Gilroy',var(--font-inter),Arial,sans-serif}
+.panaf-about :is(h2,h3,h4,p){margin:0}
+.panaf-about-heading{max-width:none;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(320px,.95fr);gap:clamp(2rem,6vw,7rem);align-items:center}
+.panaf-about-heading-copy{max-width:980px}
+.panaf-about-kicker,.panaf-about-index{display:block;font-size:.68rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+.panaf-about-kicker{color:var(--about-accent)}
+.panaf-about-heading h2{margin-top:1.6rem;font-family:'PANAF Decart',var(--font-manrope),Georgia,serif;font-size:clamp(3rem,7vw,7rem);font-weight:400;line-height:.98;letter-spacing:-.055em}
+.panaf-about-heading-copy>p{max-width:40ch;margin-top:1.5rem;color:var(--about-muted);font-size:clamp(1rem,1.3vw,1.2rem);line-height:1.6}
+.panaf-about-graphic{position:relative;justify-self:end;width:min(100%,650px);min-height:390px;padding:2rem 2rem 6.4rem;overflow:hidden;border:1px solid #c8102e55;background:linear-gradient(135deg,#fff 0%,#fff 52%,#fbf2f2 100%)}
+.panaf-about-graphic::before,.panaf-about-graphic::after{content:'';position:absolute;pointer-events:none;background:#c8102e}
+.panaf-about-graphic::before{width:72px;height:2px;top:-1px;left:0}.panaf-about-graphic::after{width:2px;height:72px;top:0;left:-1px}
+.panaf-about-graphic-label{position:relative;z-index:1;display:block;color:#a30d25;font-size:.62rem;letter-spacing:.16em}
+.panaf-about-graphic svg{position:absolute;inset:2.8rem 1.4rem 3.5rem;width:calc(100% - 2.8rem);height:calc(100% - 6.3rem);overflow:visible}
+.panaf-about-graphic svg path{stroke:#142338;stroke-width:1.25;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.panaf-about-graphic svg .about-grid{stroke:#c8102e;stroke-opacity:.1;stroke-width:.6}
+.panaf-about-graphic svg .about-accent{stroke:#c8102e;stroke-width:2.2}
+.panaf-about-graphic svg .about-dimension{stroke:#c8102e;stroke-opacity:.34;stroke-width:.8;stroke-dasharray:4 6}
+.panaf-about-graphic svg .about-node{fill:#c8102e;stroke:#fff;stroke-width:2}
+.panaf-about-graphic-stats{position:absolute;right:1rem;bottom:1rem;left:1rem;display:flex;justify-content:flex-end;gap:.65rem}
+.panaf-about-graphic-stats>span{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:.65rem;padding:.55rem .75rem;background:#fff;border:1px solid #c8102e55;box-shadow:0 6px 18px #1423380b}
+.panaf-about-graphic-stats strong{color:#c8102e;font:400 1.45rem/1 'PANAF Decart',var(--font-manrope),Georgia,serif}
+.panaf-about-graphic-stats strong small{font:inherit;font-size:.7em}
+.panaf-about-graphic-stats i{max-width:9ch;color:#5b5855;font-size:.57rem;line-height:1.25;font-style:normal;text-transform:uppercase;letter-spacing:.06em}
+.panaf-about-entities{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:clamp(3rem,7vw,6rem)}
+.panaf-about-entity{min-height:280px;padding:clamp(1.4rem,3vw,3rem);background:#fff;border:1px solid #c8102e35;border-top:2px solid var(--about-accent);display:flex;flex-direction:column;align-items:flex-start}
+.panaf-about-index{color:#77716b;font-size:.62rem}
+.panaf-about-entity h3{margin-top:auto;padding-top:2.5rem;font-family:'PANAF Decart',var(--font-manrope),Georgia,serif;font-size:clamp(1.8rem,3vw,3.2rem);font-weight:400;line-height:1.05;letter-spacing:-.04em}
+.panaf-about-entity p{max-width:55ch;margin-top:.9rem;color:var(--about-muted);font-size:.95rem;line-height:1.65}
+.panaf-about-expertise{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,7rem);align-items:end;padding:clamp(3rem,7vw,7rem) 0;border-bottom:1px solid #dedbd7}
+.panaf-about-expertise h3,.panaf-about-values-heading h3{margin-top:1rem;font-family:'PANAF Decart',var(--font-manrope),Georgia,serif;font-size:clamp(2rem,4.5vw,4.5rem);font-weight:400;line-height:1.02;letter-spacing:-.045em}
+.panaf-about-expertise>p{max-width:45ch;color:var(--about-muted);font-size:clamp(1rem,1.3vw,1.2rem);line-height:1.65}
+.panaf-about-values{display:grid;grid-template-columns:1.1fr repeat(3,1fr);gap:1rem;padding-top:clamp(3rem,6vw,6rem)}
+.panaf-about-values-heading{padding-right:1rem}
+.panaf-about-values article{border-top:1px solid #c9c5c0;padding-top:1rem}
+.panaf-about-values article>span{color:var(--about-accent);font-size:.68rem;letter-spacing:.1em}
+.panaf-about-values h4{margin-top:1.4rem;font-family:'PANAF Decart',var(--font-manrope),Georgia,serif;font-size:clamp(1.5rem,2vw,2rem);font-weight:400}
+.panaf-about-values article p{margin-top:.65rem;color:var(--about-muted);font-size:.88rem;line-height:1.55}
+@media(max-width:760px){.panaf-about{padding:4.5rem 6vw}.panaf-about-heading{grid-template-columns:1fr;gap:2rem}.panaf-about-graphic{justify-self:stretch;min-height:300px;padding:1.5rem 1.2rem 5.6rem}.panaf-about-graphic svg{inset:2.5rem .6rem 3rem;width:calc(100% - 1.2rem);height:calc(100% - 5.5rem)}.panaf-about-entities{grid-template-columns:1fr;margin-top:2.5rem}.panaf-about-entity{min-height:230px}.panaf-about-expertise{grid-template-columns:1fr;gap:1.25rem;padding:3rem 0}.panaf-about-values{grid-template-columns:1fr;gap:1.6rem;padding-top:3rem}.panaf-about-values-heading{padding-bottom:.5rem}.panaf-about-values h4{margin-top:.75rem}}
+@media(prefers-reduced-motion:reduce){.panaf-about *{scroll-behavior:auto}}
