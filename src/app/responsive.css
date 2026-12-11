@@ -117,3 +117,27 @@ address,dd,p{overflow-wrap:anywhere}
  .business-heading,.business-content,.project-page-intro,.project-page-list{padding-left:max(6vw,calc((100vw - 1680px)/2));padding-right:max(6vw,calc((100vw - 1680px)/2))}
  .panaf-footer{padding-left:max(4.1vw,calc((100vw - 1760px)/2));padding-right:max(4.1vw,calc((100vw - 1760px)/2))}
 }
+
+/* Keep the home intro link interactive and blend the film into the canvas. */
+body:has(.launch-blueprint-sequence) .launch-intro[data-launch-visible=true] .launch-actions,
+body:has(.launch-blueprint-sequence) .launch-intro[data-launch-visible=true] .launch-actions a{
+ pointer-events:auto!important;
+}
+body:has(.launch-blueprint-sequence) .launch-intro[data-launch-visible=true] .launch-actions{position:relative;z-index:7}
+body:has(.launch-blueprint-sequence) .launch-intro[data-launch-visible=true] .launch-learn{position:relative;z-index:8;cursor:pointer}
+body:has(.launch-blueprint-sequence) .launch-intro.is-launch-story .launch-sticky{background:#ededed!important}
+@media(min-width:768px){
+ body:has(.launch-blueprint-sequence) .launch-intro.is-launch-story .launch-background-video{
+  left:26%!important;right:0!important;top:0!important;width:74%!important;height:100%!important;
+  transform:none!important;object-fit:cover!important;opacity:1!important;mix-blend-mode:normal!important;filter:none!important;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0%,transparent 8%,#000 48%);
+  mask-image:linear-gradient(90deg,transparent 0%,transparent 8%,#000 48%);
+ }
+}
+@media(max-width:767px){
+ body:has(.launch-blueprint-sequence) .launch-intro.is-launch-story .launch-background-video{
+  left:0!important;right:0!important;top:48%!important;width:100%!important;height:42%!important;
+  transform:none!important;object-fit:contain!important;opacity:1!important;mix-blend-mode:normal!important;filter:none!important;
+  -webkit-mask-image:none;mask-image:none;
+ }
+}

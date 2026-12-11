@@ -2,6 +2,8 @@
 
 Site vitrine francophone du Groupe Panafricain et de la Société Civile Immobilière PANAF. Le projet présente les activités immobilières et de construction, les projets, les terrains et les moyens de contact de l’entreprise.
 
+La documentation détaillée du fonctionnement, des routes, de l’architecture, du formulaire et du déploiement est disponible dans [`docs/documentation-projet.md`](docs/documentation-projet.md).
+
 ## Technologies
 
 - Next.js App Router et React
