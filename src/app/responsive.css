@@ -1,0 +1,119 @@
+/* Final layout safeguards shared by all PANAF routes. */
+html,
+body{
+ max-width:100%;
+ overflow-x:clip;
+}
+body,#contenu,main{min-width:0}
+img,video,canvas,iframe{max-width:100%}
+button,input,select,textarea{max-width:100%}
+address,dd,p{overflow-wrap:anywhere}
+
+/* Collapse the full navigation before its links become cramped. */
+@media(max-width:1100px){
+ .site-header.panaf-header{grid-template-columns:minmax(0,1fr) auto;gap:.75rem}
+ .era-primary-nav{display:none}
+ .site-header.panaf-header .era-menu-trigger{display:inline-flex}
+}
+
+/* Compact tablet layouts: keep forms and project copy comfortably readable. */
+@media(max-width:900px){
+ .business-contact{grid-template-columns:minmax(0,1fr);gap:1.25rem}
+ .business-contact-info,.business-contact-form{min-width:0}
+ .project-feature{grid-template-columns:minmax(0,1fr);gap:1.5rem;padding:2.5rem 0}
+ .project-feature:nth-child(even) .project-feature-image{order:0}
+ .project-feature-image{height:auto;aspect-ratio:16/10}
+ .panaf-about-heading{grid-template-columns:minmax(0,1fr);gap:2rem}
+ .panaf-about-graphic{justify-self:stretch;width:100%;min-height:320px}
+ .panaf-about-entities{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .panaf-about-expertise{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .panaf-about-values{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .business-contact-form .contact-form{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
+/* Phones and narrow portrait windows. */
+@media(max-width:650px){
+ .site-header.panaf-header{padding-inline:4vw;gap:.5rem}
+ .site-header.panaf-header .era-header-right{gap:.35rem}
+ .era-brand img{width:clamp(94px,27vw,125px)}
+ .site-header.panaf-header .era-menu-trigger{min-width:44px;min-height:44px;padding:.5rem .65rem}
+ .panaf-about{padding:3.75rem 5vw}
+ .panaf-about-heading h2{font-size:clamp(2.5rem,10vw,4.2rem)}
+ .panaf-about-graphic{min-height:270px;padding:1.2rem 1rem 5.3rem}
+ .panaf-about-graphic-stats{right:.6rem;left:.6rem;gap:.4rem}
+ .panaf-about-graphic-stats>span{gap:.4rem;padding:.45rem .5rem}
+ .panaf-about-graphic-stats i{font-size:.5rem}
+ .panaf-about-entities,.panaf-about-expertise,.panaf-about-values{grid-template-columns:minmax(0,1fr)}
+ .panaf-about-entity{min-height:0;gap:1rem}
+ .panaf-about-entity h3{margin-top:1rem;padding-top:.5rem}
+ .metrics{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .metrics>div{min-width:0;padding:1rem 5vw}
+ .metrics>div:last-child:nth-child(odd){grid-column:1/-1}
+ .business-heading{padding-inline:5vw}
+ .panaf-business-page .business-heading h1{font-size:clamp(2.6rem,11vw,4.2rem);overflow-wrap:anywhere}
+ .business-heading p{font-size:1rem;max-width:42ch}
+ .business-content{padding-inline:5vw}
+ .business-contact-form .contact-form{grid-template-columns:minmax(0,1fr);gap:1rem}
+ .business-contact-form .contact-form>label{grid-column:1}
+ .business-contact-form .contact-form>label:has(textarea),.business-contact-form .consent,.business-contact-form .contact-form>p{grid-column:1}
+ .business-contact-form .contact-form .consent{flex-wrap:wrap}
+ .project-feature-facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .panaf-footer-info{grid-template-columns:minmax(0,1fr)}
+ .panaf-footer-call-wrap{width:min(38vw,150px)}
+ .panaf-footer-map-frame{width:100%}
+ .visit-controls{left:var(--visit-gutter);right:var(--visit-gutter);flex-wrap:wrap;max-width:none}
+ .visit-controls>button{flex:1 1 auto;justify-content:space-between;min-width:0}
+ .toto-copy h1 span{white-space:normal;overflow-wrap:anywhere}
+ .toto-actions{flex-wrap:wrap}
+ .toto-primary{max-width:100%}
+ .toto-progress{max-width:48vw}
+ .toto-progress>span:first-child{white-space:normal}
+ .panaf-autoscroll{right:max(12px,env(safe-area-inset-right,0px));bottom:calc(14px + env(safe-area-inset-bottom,0px))}
+}
+
+/* Very narrow phones (320–375 px) and browser zoom. */
+@media(max-width:390px){
+ .business-contact-info,.business-contact-form{padding:1rem}
+ .business-contact-info dd{font-size:.95rem}
+ .land-index-row{column-gap:.65rem}
+ .land-index-row strong{font-size:clamp(.9rem,4.5vw,1.05rem);overflow-wrap:anywhere}
+ .business-link{gap:.4rem;padding-inline:.7rem;font-size:.74rem}
+ .project-feature-copy h2{font-size:clamp(2rem,9vw,2.7rem)}
+ .project-feature-facts{grid-template-columns:minmax(0,1fr)}
+ .panaf-footer-fact{grid-template-columns:28px minmax(0,1fr);gap:.6rem}
+ .panaf-footer-logo{width:min(68vw,190px)}
+ .launch-blueprint-sequence .launch-copy{max-width:100%}
+ .launch-blueprint-sequence .launch-copy>.launch-actions{flex-wrap:wrap}
+ .launch-blueprint-sequence .launch-project{max-width:100%;min-width:0}
+ .toto-progress-track{width:38px}
+}
+
+/* Short landscape phones: avoid oversized sticky panels taller than the screen. */
+@media(max-height:520px) and (max-width:900px) and (orientation:landscape){
+ .business-heading{padding-top:calc(var(--header-h,70px) + .75rem);padding-bottom:1rem}
+ .business-heading h1{font-size:clamp(2.2rem,7vw,3.6rem);margin:.7rem 0 .4rem}
+ .business-content{padding-block:1.5rem}
+ .toto-stage{min-height:0;height:calc(100svh - var(--header-h,70px))}
+ .toto-copy{top:5%;width:43%;transform:none}
+ .toto-copy h1{font-size:clamp(1.8rem,5.5vw,3rem)}
+ .toto-lead{margin-top:.5rem;font-size:.9rem}
+ .toto-actions{margin-top:.6rem}
+ .toto-phase{margin-top:.6rem}
+ .toto-scroll-hint{display:none}
+ .visit-top{top:calc(var(--header-h,70px) + 8px)}
+}
+
+@media(max-height:650px) and (max-width:650px) and (orientation:portrait){
+ .toto-stage{min-height:0}
+ .toto-copy{top:5%}
+ .toto-eyebrow{margin-bottom:.55rem}
+ .toto-phase{margin-top:.55rem}
+ .toto-phase p{font-size:.68rem;line-height:1.35}
+ .toto-scroll-hint{bottom:1.5%}
+}
+
+/* Spacious desktop and ultrawide displays. */
+@media(min-width:1800px){
+ .business-heading,.business-content,.project-page-intro,.project-page-list{padding-left:max(6vw,calc((100vw - 1680px)/2));padding-right:max(6vw,calc((100vw - 1680px)/2))}
+ .panaf-footer{padding-left:max(4.1vw,calc((100vw - 1760px)/2));padding-right:max(4.1vw,calc((100vw - 1760px)/2))}
+}
