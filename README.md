@@ -33,15 +33,14 @@ Les expériences `/toto` et `/titi` sont des pages de démonstration visuelle. L
 
 ```bash
 npm ci
-cp .env.example .env.local
 npm run dev
 ```
 
 Le serveur de développement est disponible à l’adresse affichée par Next.js, généralement `http://localhost:3000`.
 
-## Variables d’environnement
+## Configuration facultative de l’hébergement
 
-Les variables de contact restent désactivées tant que leur configuration serveur n’est pas complète. Ne placez jamais de clés secrètes dans une variable `NEXT_PUBLIC_*` ou dans le dépôt.
+Aucun fichier `.env` n’est requis pour lancer le site vitrine. Le formulaire de contact serveur nécessite une configuration sur l’hébergeur pour envoyer les demandes ; sans celle-ci, les coordonnées téléphoniques et l’adresse e-mail restent disponibles comme solutions de contact. Ne placez jamais de clés secrètes dans une variable `NEXT_PUBLIC_*` ou dans le dépôt.
 
 | Variable | Utilité |
 | --- | --- |
@@ -56,7 +55,7 @@ Les variables de contact restent désactivées tant que leur configuration serve
 | `SITE_INDEXABLE` | Autorise l’indexation seulement si la valeur est `true`, que `NEXT_PUBLIC_SITE_URL` est défini et que l’environnement est la production Vercel |
 | `PANAF_SHOW_ORIGINALS` | Active les médias originaux uniquement lorsqu’ils ont été fournis et approuvés (`true`/`false`) |
 
-Pour un démarrage local, laisse `CONTACT_ENABLED=false` et `SITE_INDEXABLE=false` jusqu’à ce que les intégrations soient prêtes.
+Configure uniquement les variables nécessaires dans les paramètres de l’hébergeur. Active `CONTACT_ENABLED` après vérification de Resend et Redis ; active l’indexation après validation du domaine de production.
 
 ## Commandes
 
